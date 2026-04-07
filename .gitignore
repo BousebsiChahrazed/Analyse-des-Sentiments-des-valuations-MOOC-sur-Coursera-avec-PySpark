@@ -1,0 +1,94 @@
+# ========================
+# .gitignore for PySpark MOOC Sentiment Analysis Project
+# ========================
+
+# ── Python & Jupyter ─────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Spark & Big Data temporary files ─────────────────────
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+*.out
+*.tmp
+*.parquet.crc
+*.snappy.parquet.crc
+_hadoop*
+.sparkmagic*
+
+# ── Project-specific large files ─────────────────────────
+# We keep the zipped models but ignore the unpacked folder (very large)
+mooc_models/
+
+# Ignore the large original CSV if you prefer to use DVC / Git LFS later
+# reviews.csv          # ← uncomment only if you want to ignore the raw data
+
+# ── IDE & OS files ───────────────────────────────────────
+# JetBrains / IntelliJ / PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Logs & temporary folders ─────────────────────────────
+logs/
+temp/
+tmp/
+cache/
+*.csv~*
+*.xlsx~*
+
+# ── Build & distribution ─────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ── Spark ML models (already zipped) ─────────────────────
+# We only commit mooc_models.zip
+mooc_models.zip   # ← remove this line if you want to commit the zip
+
+# ── Other ────────────────────────────────────────────────
+# Ignore any personal config
+*.env
+config.ini
+
+# Ignore large binary files not needed in git
+*.zip
+*.tar.gz
+*.rar
+
+# ========================
+# End of .gitignore
+# ========================
